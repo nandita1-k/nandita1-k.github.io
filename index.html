@@ -510,7 +510,54 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <!-- Project Card 1: macOS PDF Converter -->
+            <!-- Project Card 1 (Featured): PopMIR -->
+            <article class="md:col-span-2 group relative flex flex-col justify-between rounded-2xl overflow-hidden bg-white/95 border border-pink-100 hover:border-rose-300 shadow-sm hover:shadow-xl hover:shadow-pink-500/15 transition-all duration-300 hover:-translate-y-1">
+                <!-- Top Pink-to-Rose Gradient Accent Bar -->
+                <div class="h-1.5 w-full bg-gradient-to-r from-fuchsia-500 via-pink-500 to-rose-500"></div>
+
+                <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-5">
+                            <div class="w-11 h-11 rounded-xl bg-fuchsia-50 border border-fuchsia-200/80 flex items-center justify-center text-pink-600">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3"></path>
+                                </svg>
+                            </div>
+                            <a href="https://github.com/nandita1-k/popmir" target="_blank" rel="noopener noreferrer" aria-label="View PopMIR on GitHub"
+                               class="inline-flex items-center gap-1.5 text-xs font-mono text-plum-500 hover:text-rose-600 transition-colors p-2 -mr-2 rounded-lg">
+                                <span>GitHub</span>
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                                </svg>
+                            </a>
+                        </div>
+
+                        <h3 class="text-xl font-bold text-plum-950 group-hover:text-rose-600 transition-colors">
+                            PopMIR — Dissecting Pop Song Composition &amp; Production with Audio DSP and Deep Learning
+                        </h3>
+                        <p class="mt-3 text-sm sm:text-base text-plum-700 leading-relaxed">
+                            PopMIR is a modular Music Information Retrieval (MIR) pipeline written in Python that reverse-engineers how modern pop songs are composed, arranged, and produced. Given a single stereo audio track, PopMIR separates the mix into 6 isolated instrument stems, extracts rhythm/tempo/meter, estimates the musical key, vocal melody contour, scale degrees, and Roman-numeral chord progression, segments the song's structural form (Intro, Verse, Pre-Chorus, Chorus, Bridge, Outro), and maps an 11-layer instrument orchestration matrix across the entire song.
+                        </p>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-pink-100 flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-lg text-xs font-mono bg-pink-50 text-rose-700 border border-rose-200/70">
+                            Python
+                        </span>
+                        <span class="px-3 py-1 rounded-lg text-xs font-mono bg-pink-50 text-rose-700 border border-rose-200/70">
+                            Audio DSP
+                        </span>
+                        <span class="px-3 py-1 rounded-lg text-xs font-mono bg-pink-50 text-rose-700 border border-rose-200/70">
+                            Deep Learning
+                        </span>
+                        <span class="px-3 py-1 rounded-lg text-xs font-mono bg-fuchsia-50 text-fuchsia-700 border border-fuchsia-200/70">
+                            Music Information Retrieval
+                        </span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project Card 2: macOS PDF Converter -->
             <article class="group relative flex flex-col justify-between rounded-2xl overflow-hidden bg-white/95 border border-pink-100 hover:border-rose-300 shadow-sm hover:shadow-xl hover:shadow-pink-500/15 transition-all duration-300 hover:-translate-y-1">
                 <!-- Top Pink-to-Rose Gradient Accent Bar -->
                 <div class="h-1.5 w-full bg-gradient-to-r from-pink-500 via-rose-400 to-pink-400"></div>
@@ -548,7 +595,7 @@
                 </div>
             </article>
 
-            <!-- Project Card 2: Personal Portfolio -->
+            <!-- Project Card 3: Personal Portfolio -->
             <article class="group relative flex flex-col justify-between rounded-2xl overflow-hidden bg-white/95 border border-pink-100 hover:border-rose-300 shadow-sm hover:shadow-xl hover:shadow-pink-500/15 transition-all duration-300 hover:-translate-y-1">
                 <!-- Top Pink-to-Rose Gradient Accent Bar -->
                 <div class="h-1.5 w-full bg-gradient-to-r from-rose-500 via-pink-500 to-fuchsia-400"></div>
